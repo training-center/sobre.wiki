@@ -1,3 +1,3 @@
 ## Documentação Training Center
 
-- [editorial]()
+- [Editorial](https://github.com/training-center/sobre/wiki/Editorial)
