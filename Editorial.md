@@ -2,7 +2,7 @@
 
 > Documentação do blog do Training Center
 
-- [guia geral para editores(as)](t#guia-para-editoresas-do-training-center)
+- [guia geral para editores(as)](#guia-para-editoresas-do-training-center)
 - [como alguém se torna escritor(a) no Training Center]()
 - [tipos de artigos nós precisamos]()
 - [como publicar no Training Center (enviando para a publicação)]()
